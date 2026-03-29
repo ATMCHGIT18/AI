@@ -1,0 +1,15 @@
+1.⁠ ⁠Difference between Time-of-flight and Triangulation-based systems (chapter 1)
+       1.1 how time is calculated in TOF cameras?
+       1.2 how can we measure depth in TOF cameras to cost less?
+       1.3 explain PDFs
+
+2.⁠ ⁠Type of LED. Light filter. (chapter 1)
+3.⁠ ⁠Pose Estimation and Model. Hand Pose Estimation. (chapter 😍
+4.⁠ ⁠What is a Skeletal Model? What is a Joint? "Components" or "Joints" . And the difference   between a joint and elbow or any part in the body (Answer is the degree of frame) (chapter 😍
+5.⁠ ⁠Outcomes of Leap Motion. Types of different Sensors.(What is Leap Sensor? Also The instrument inside.) (chapter 9)
+6.⁠ ⁠What is Motion tracking? ⁠On Structured Light. (chapter 1 possibly)
+7. What are Depth Images?
+8. What is a Point Cloud?
+9. Depth image VS point Cloud
+10. What is Pose Tracking?
+11. Pose Tracking VS Pose estimation.
